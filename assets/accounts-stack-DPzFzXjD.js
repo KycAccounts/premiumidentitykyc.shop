@@ -1,0 +1,1 @@
+var e=`/assets/accounts-stack-D9SIDw7L.svg`;export{e as t};
